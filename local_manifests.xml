@@ -7,7 +7,7 @@
 
   <project name="tree_device_xiaomi_blossom" path="device/xiaomi/blossom" remote="ab" revision="17.0" />
 
-  <project name="crdroidandroid/proprietary_vendor_xiaomi_blossom" path="vendor/xiaomi/blossom" remote="gh" revision="17.0" />
+  <project name="proprietary_vendor_xiaomi_blossom" path="vendor/xiaomi/blossom" remote="ab" revision="main" />
 
   <project path="device/xiaomi/blossom-kernel" name="crdroidandroid/android_kernel_xiaomi_blossom" remote="gh" revision="17.0" >
     <linkfile src="headers" dest="kernel/xiaomi/blossom" />
